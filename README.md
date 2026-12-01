@@ -15,7 +15,6 @@ I started in finance and moved into **sales and growth at startups**. On the sid
 | Project | What it is |
 | --- | --- |
 | [OpenGTM](https://github.com/div8k/OpenGTM) | An open-source Claude skill that helps founders and local businesses with go-to-market |
-| [CensusGuessr](https://censusguessr.vercel.app) | A daily game: guess the mystery city from its census data |
 | [Misfit](https://misfit-tau.vercel.app) | A daily game: four objects, one is the wrong size. Spot it and fix it |
 
 ### 💼 Before this
